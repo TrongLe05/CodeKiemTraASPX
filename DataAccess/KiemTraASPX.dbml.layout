@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 8.5" name="KiemTraASPX">
+  <DataContextMoniker Name="/KiemTraASPXDataContext" />
+  <nestedChildShapes>
+    <classShape Id="28780fa6-c0e1-4dfa-9d21-9f73cc6afa32" absoluteBounds="2.5, 1.5, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/KiemTraASPXDataContext/User" />
+      <nestedChildShapes>
+        <elementListCompartment Id="0b6d9794-3359-457a-a3f2-c8f381d51459" absoluteBounds="2.5149999999999997, 1.96, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="62a0def8-5b0a-4ae5-ad58-3447247b1398" absoluteBounds="5.25, 1.5, 2, 1.9631982421875">
+      <DataClassMoniker Name="/KiemTraASPXDataContext/Product" />
+      <nestedChildShapes>
+        <elementListCompartment Id="16062613-f258-46cd-8fa1-b3d83f862155" absoluteBounds="5.2650000000000006, 1.96, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

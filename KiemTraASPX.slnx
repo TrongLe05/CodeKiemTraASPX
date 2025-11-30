@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DataAccess/DataAccess.csproj" Id="840b235b-a50f-4ff8-b848-403f553a5ff8" />
+  <Project Path="KiemTraASPX/KiemTraASPX.csproj" Id="0de6d3d4-8543-4cfc-936c-44e44ee0b8d1" />
+</Solution>
